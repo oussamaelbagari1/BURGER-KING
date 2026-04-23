@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Burger Website</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;600;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: antiquewhite;
+    font-family: 'Roboto Slab', serif;
+}
+
+
+.nav{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo img{
+    width: 45px;
+}
+
+.nav ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: #1c0a0a;
+    font-weight: 600;
+}
+
+.nav ul li a:hover{
+    color: orange;
+}
+
+.rg a{
+    text-decoration: none;
+    color: white;
+    background-color: orange;
+    padding: 10px 18px;
+    border-radius: 22px;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+
+.hero{
+    position: relative;
+    padding: 60px;
+}
+
+.hero h1{
+    color: #502314;
+    font-size: 70px;
+    line-height: 1.1;
+}
+
+.fop{
+    position: absolute;
+    right: 0;
+    top: 50px;
+}
+
+.fop img{
+    width: 520px;
+}
+
+.pom{
+    width: 100%;
+    margin-top: 40px;
+}
+
+footer{
+    background-color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+footer .bra{
+    width: 50px;
+    display: block;
+    margin: auto;
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+footer ul li a{
+    text-decoration: none;
+    color: #1c0a0a;
+    font-weight: 600;
+}
+
+footer .img{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer .img img{
+    width: 35px;
+}
+
+
+@media (max-width: 900px){
+    .hero h1{
+        font-size: 45px;
+    }
+
+    .fop img{
+        width: 350px;
+    }
+}
+
+@media (max-width: 600px){
+    .nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero{
+        padding: 30px;
+    }
+
+    .fop{
+        position: static;
+        text-align: center;
+        margin-top: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+    <div class="logo">
+        <img src="brand.363b16d.png" alt="logo">
+    </div>
+
+    <ul>
+        <li><a href="#">Acceuil</a></li>
+        <li><a href="#">Find Your BK</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">What's New</a></li>
+    </ul>
+
+    <div class="rg">
+        <a href="#">Register</a>
+        <a href="#">Login</a>
+        <a href="#">☰</a>
+    </div>
+</div>
+
+
+<div class="hero">
+    <h1>
+        ORDER YOUR <br>
+        FAVORITE MEAL <br>
+        NOW!
+    </h1>
+
+    <div class="fop">
+        <img src="burger-1.094bc51.png" alt="burger">
+    </div>
+</div>
+
+<img class="pom" src="Capture d'écran 2025-12-30 120638.png" alt="menu">
+
+
+<footer>
+    <img src="brand.363b16d.png" class="bra">
+
+    <ul>
+        <li><a href="#">OUR MENU</a></li>
+        <li><a href="#">LATEST OFFERS</a></li>
+        <li><a href="#">LOCATIONS</a></li>
+    </ul>
+
+    <div class="img">
+        <img src="instagram.png">
+        <img src="facebook.png">
+        <img src="twitter.png">
+    </div>
+</footer>
+
+</body>
+</html>
